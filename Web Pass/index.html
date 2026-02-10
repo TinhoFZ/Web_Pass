@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEB PASS</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="src/assets/css/styles.css" />
+</head>
+<body>
+    <header>
+        <h1>📍 WEB PASS</h1>
+        <p>Sistema de Cadastro de Localidades e Usuários</p>
+    </header>
+
+    <div class="container">
+        <div id="map"></div>
+        
+        <form id="employee-form">
+            <input type="text" id="employee-name" placeholder="Nome" required>
+            <input type="text" id="employee-role" placeholder="Função" required>
+            <input type="text" id="employee-shift" placeholder="Turno (ex.: 08:00-16:00)">
+            <button type="submit">Adicionar Funcionário</button>
+        </form>
+
+        <div style="margin-top:8px">
+            <button id="show-employees-btn">Mostrar Funcionários e Atribuições</button>
+            <button id="hide-employees-btn">Ocultar Funcionários</button>
+            <div id="employees-overview" style="margin-top:8px; max-height:240px; overflow:auto; border:1px solid #ddd; padding:8px; background:#fff"></div>
+        </div>
+
+        <div class="controls">
+            <div class="card">
+                <h3>💾 Exportar / Importar</h3>
+                <textarea id="data-code" placeholder="Cole ou gere o código aqui..." readonly></textarea>
+                <button id="export-btn">📤 Exportar</button>
+                <button id="import-btn">📥 Importar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="src/assets/js/map.js"></script>
+    <script src="src/assets/js/script.js"></script>
+</body>
+</html>
